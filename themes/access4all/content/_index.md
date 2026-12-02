@@ -3,7 +3,7 @@ title = 'Home'
 date = 2026-03-17T07:21:00.000+01:00
 draft = false
 [params]
-  heading_project_description = 'Project description'
+  heading_project_description = 'Project description!'
   button_read_more = 'Read more'
   heading_in_the_spotlight = 'In the spotlight'
   heading_news_events = 'Outreach & Media'
