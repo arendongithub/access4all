@@ -103,7 +103,7 @@
       >
       <ul class="mt-6 ml-3 list-outside list-disc text-sm text-gray-600">
         {{ range where (site.RegularPages.ByParam "publication_date").Reverse
-        "Params.publication_type" "project" | first 3 }}
+        "Params.publication_type" "academic" | first 3 }}
         <li class="mt-4 hover:text-blue-400">
           <a
             href='{{ .Param "publication_url" }}'
