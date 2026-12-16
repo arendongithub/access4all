@@ -4,13 +4,13 @@
 <div class="mx-auto mt-12 max-w-5xl px-6">
   <div class="mb-12">
     <h1 class="text-4xl font-semibold text-blue-400">
-      {{ .Param "heading_project_publications" }}
+      {{ .Param "heading_academic_publications" }}
     </h1>
   </div>
   <div>
     <ul class="ml-6 list-outside list-disc">
       {{ range where (site.RegularPages.ByParam "publication_year").Reverse
-      "Params.publication_type" "project" }}
+      "Params.publication_type" "academic" }}
       <li class="py-3 hover:text-blue-400">
         <a
           href='{{ .Param "publication_url" }}'
@@ -28,19 +28,19 @@
   </div>
 </div>
 
-<!--
+
 <hr class="mx-auto my-12 max-w-5xl border-t border-gray-300 px-6" />
 
 <div class="mx-auto mt-12 max-w-5xl px-6">
   <div class="mb-12">
     <h1 class="text-4xl font-semibold text-blue-400">
-      {{ .Param "heading_related_readings" }}
+      {{ .Param "heading_reports" }}
     </h1>
   </div>
   <div>
     <ul class="ml-4 list-outside list-disc">
       {{ range where (site.RegularPages.ByParam "publication_date").Reverse
-      "Params.publication_type" "related_reading" }}
+      "Params.publication_type" "report" }}
       <li class="py-3 hover:text-blue-400">
         <a
           href='{{ .Param "publication_url" }}'
@@ -57,6 +57,6 @@
     </ul>
   </div>
 </div>
--->
+
 
 {{ end }}

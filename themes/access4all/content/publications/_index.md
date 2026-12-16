@@ -5,6 +5,6 @@ layout = 'publications'
 type = 'custom_page'
 draft = false
 [params]
-    heading_project_publications = 'Academic publications'
-    heading_related_readings = 'Related readings'
+    heading_academic_publications = 'Academic publications'
+    heading_reports = 'Reports'
 +++
