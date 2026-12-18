@@ -4,9 +4,9 @@ draft = false
 [params]
     post_type = 'publication'
     publication_type = 'report' # publication_type is 'academic' or 'report'
-    publication_title = 'Coming soon'
+    publication_title = 'Fritz, M., Martinez-Böhme, S., Vande Walle, B., Eiselt, S., Bartram, S. & De Bruycker, I. (2026, December 21). The People Behind EU Lobbying - Results of the ACCESS4ALL-Survey on EU Public Affairs Professionals'
     #publication_year = 2026
-    #publication_url = 'https://doi.org/10.1080/01402382.2026.2741326'
+    #publication_url = 'https://surfdrive.surf.nl'
 +++
 
 <!-- [optional] A one-liner to describe the publication. -->
