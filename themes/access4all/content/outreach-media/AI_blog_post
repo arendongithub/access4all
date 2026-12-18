@@ -1,14 +1,14 @@
 +++
-title = 'The Lobbyist’s Edge in the Age of AI'
+title = 'Breaking the “old boys’ club” – How socio-demographics shape lobbying access in the EU'
 date = 2026-12-18T11:08:00.000+02:00
-summary = 'What is the Role of Lobbyists in the Age of AI?'
+summary = 'Do the socio-demographic characteristics of lobbyists affect their access to Members of the European Parliament?'
 layout = 'outreach-media-detail'
 type = 'custom_page'
 draft = false
 [params]
   post_type = 'media' # post_type is 'outreach' or 'media'
-  post_thumbnail = 'AI_blog_post.png'
-  media_author = 'Iskander De Bruycker & Britt Vande Walle'
+  post_thumbnail = 'lse_oldboys.png'
+  media_author = 'Iskander De Bruycker'
 
 +++
 
