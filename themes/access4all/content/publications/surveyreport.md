@@ -1,6 +1,6 @@
 +++
 title = 'Publications'
-draft = false
+draft = true
 [params]
     post_type = 'publication'
     publication_type = 'report' # publication_type is 'academic' or 'report'
