@@ -1,14 +1,14 @@
 +++
-title = The Lobbyist's Edge in the Age of AI'
+title = "The Lobbyist's Edge in the Age of AI"
 date = 2026-12-21T08:45:12.909Z
-summary = 'What is the Role of a Lobbyist in the Age of AI?'
-layout = 'outreach-media-detail'
-type = 'custom_page'
+summary = "What is the Role of a Lobbyist in the Age of AI?"
+layout = "outreach-media-detail"
+type = "custom_page"
 draft = false
 [params]
-  post_type = 'media' # post_type is 'outreach' or 'media'
-  post_thumbnail = 'AI_blog_post.png'
-  media_author = 'Iskander De Bruycker & Britt Vande Walle'
+  post_type = "media" # post_type is 'outreach' or 'media'
+  post_thumbnail = "AI_blog_post.png"
+  media_author = "Iskander De Bruycker & Britt Vande Walle"
 
 +++
 
