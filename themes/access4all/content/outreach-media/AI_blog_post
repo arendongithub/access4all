@@ -7,7 +7,7 @@ type = 'custom_page'
 draft = false
 [params]
   post_type = 'media' # post_type is 'outreach' or 'media'
-  post_thumbnail = 'lse_oldboys.png'
+  post_thumbnail = 'AI_blog_post.png'
   media_author = 'Iskander De Bruycker & Britt Vande Walle'
 
 +++
