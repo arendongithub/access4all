@@ -14,4 +14,4 @@ draft = false
 
 <!-- News post content. -->
 
-What is the role of a lobbyist in an age where AI can summarise information in seconds? In a new blog post, Iskander de Bruycker and Britt Vande Walle discuss the qualities which can still make lobbyists stand out in the age of AI and the changing composition of public affairs teams. <span class="font-semibold">[_Read our full post_](https://iskanderdebruycker.com/blog/the-lobbyists-edge-in-the-age-of-ai)</span>
+What is the role of a lobbyist in an age where AI can summarise information in seconds? In a new blog post, Iskander De Bruycker and Britt Vande Walle discuss the qualities which can still make lobbyists stand out in the age of AI and the changing composition of public affairs teams. <span class="font-semibold">[_Read our full post_](https://iskanderdebruycker.com/blog/the-lobbyists-edge-in-the-age-of-ai)</span>
