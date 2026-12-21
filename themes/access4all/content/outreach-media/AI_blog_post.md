@@ -1,6 +1,6 @@
 +++
 title = 'The Edge of a Lobbyist in the Age of AI'
-date = 2026-12-21T09:45:12.909+01:00
+date = 2026-12-18T09:45:12.909+01:00
 summary = 'What is the Role of a Lobbyist in the Age of AI?'
 layout = 'outreach-media-detail'
 type = 'custom_page'
